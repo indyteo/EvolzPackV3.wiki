@@ -1,6 +1,6 @@
 # Le système de nuit multijoueur
 ## Présentation
-Ce système a pour but de **simplifier le passage de la nuit** en multijoueur. Le principe est simple : Lorsqu'un joueur **essaye de passer la nuit**, le jeu va vérifier si le **pourcentage de joueurs** [[non-AFK|AFK]] dans l'`Overworld` est **supérieur ou égal** à la valeur de la [[constante|Constantes]] [`SLEEP_PERCENT`](/Constantes#liste-complète) *(30 % par défaut)*.
+Ce système a pour but de **simplifier le passage de la nuit** en multijoueur. Le principe est simple : Lorsqu'un joueur **essaye de passer la nuit**, le jeu va vérifier si le **pourcentage de joueurs** [[non-AFK|AFK]] dans l'`Overworld` est **supérieur ou égal** à la valeur de la [[constante|Constantes]] [`SLEEP_PERCENT`](Constantes#liste-complète) *(30 % par défaut)*.
 
 ## Les affichages
 Afin de bien **visualiser** les différentes informations, de nombreux **affichages** sont présents à ce propos. Tous ces affichages ne sont normalement visibles que **la nuit**, si au **moins une personne** essaye de **dormir**.
