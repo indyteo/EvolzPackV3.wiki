@@ -23,4 +23,4 @@ Fonctionnalité | Présentation
 Comme vous pouvez le constater par rapport à la saison précédente, de **nombreux ajouts** sont arrivés grâce à **l'important travail d'[indyteo](/indyteo "Accéder au profil de indyteo")**, et les **tombes** à la mort des joueurs ont été **supprimées**.
 
 ## Remerciements
-Nous souhaitons vous remercier de nous accompagner dans ce projet qui, sans vous, n'existerait pas. Nous remercions également **PinkyGreen_** pour son aide sur le document des avancements.
+Nous souhaitons vous remercier de nous accompagner dans ce projet qui, sans vous, n'existerait pas. Nous remercions également **Lex** pour son aide sur le document des avancements.
