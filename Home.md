@@ -1,3 +1,5 @@
+[![Logo d'EvolzMC](https://pbs.twimg.com/profile_banners/947519712400900102/1594906615)](https://discord.gg/BqxpXZX "Rejoignez notre serveur Discord")
+
 # EvolzPackV3
 ## Bienvenue !
 Bienvenue sur le Wiki du *DataPack* de la **saison 3 du survie d'EvolzMC**, par *[indyteo](/indyteo "Accéder au profil de indyteo")* & *[BlooSkyd](/BlooSkyd "Accéder au profil de BlooSkyd")* !
@@ -9,8 +11,8 @@ Rejoignez notre serveur **Discord** pour savoir comment participer : *[https://d
 Voici une liste des **fonctionnalités** présentes dans ce *DataPack*, détaillées chacune sur leur **page Wiki** :
 Fonctionnalité | Présentation
 :---:|:---
-[[Advancements]] | Les **nombreux [avancements personnalisés](https://docs.google.com/spreadsheets/d/1Eq_GHikS2VOh3K4CZvOgtjgqaBz0Ngd2uFAyUm-vH08/edit?usp=sharing "Accéder au document Google Sheet récapitulatif")** ajoutés cette saison, avec une toute nouvelle branche sur la **mythologie** !
-[[Crafts]] | Les **nombreuses [recettes personnalisées](https://docs.google.com/spreadsheets/d/1Eq_GHikS2VOh3K4CZvOgtjgqaBz0Ngd2uFAyUm-vH08/edit?usp=sharing "Accéder au document Google Sheet récapitulatif")** ajoutées cette saison, avec la **modification** de certains **natifs**.
+[[Advancements]] | Les **nombreux [avancements personnalisés](https://docs.google.com/spreadsheets/d/1Eq_GHikS2VOh3K4CZvOgtjgqaBz0Ngd2uFAyUm-vH08/edit?usp=sharing "Accéder au document Google Sheets récapitulatif")** ajoutés cette saison, avec une toute nouvelle branche sur la **mythologie** !
+[[Crafts]] | Les **nombreuses [recettes personnalisées](https://docs.google.com/spreadsheets/d/1Eq_GHikS2VOh3K4CZvOgtjgqaBz0Ngd2uFAyUm-vH08/edit?usp=sharing "Accéder au document Google Sheets récapitulatif")** ajoutées cette saison, avec la **modification** de certains **natifs**.
 [[AFK]] | Le [[système d'AFK\|AFK]] permet de **détecter lorsqu'un joueur est inactif** afin de ne pas pénaliser les joueurs actifs *(détection du [[passage de la nuit multi-joueur\|Multiplayer Sleep]], etc...)*.
 [[Multiplayer Sleep]] | Un système de calcul du [pourcentage de joueurs couchés](Constantes#liste-complète "Voir la constante SLEEP_PERCENT") afin de passer la nuit sans que tout le monde ne doive dormir.
 [[Dimensions]] | Ce système ne correspond pas à un *ajout* de dimensions, mais à un **blocage** ! Il permet d'**activer ou désactiver** l'`Overworld` et l'`End` avec [une simple commande](Constantes#liste-complète "Voir les constantes NO_OVERWORLD et NO_END").
@@ -23,4 +25,4 @@ Fonctionnalité | Présentation
 Comme vous pouvez le constater par rapport à la saison précédente, de **nombreux ajouts** sont arrivés grâce à **l'important travail d'[indyteo](/indyteo "Accéder au profil de indyteo")**, et les **tombes** à la mort des joueurs ont été **supprimées**.
 
 ## Remerciements
-Nous souhaitons vous remercier de nous accompagner dans ce projet qui, sans vous, n'existerait pas. Nous remercions également **Lex** pour son aide sur le document des avancements.
+Nous souhaitons **vous remercier** de nous accompagner dans ce projet qui, sans vous, n'existerait pas. Nous remercions également **Lex** pour son immense aide sur le document des avancements.
